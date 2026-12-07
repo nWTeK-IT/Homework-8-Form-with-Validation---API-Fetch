@@ -1,0 +1,634 @@
+
+/* Importing custom fonts */
+@import url('https://fonts.cdnfonts.com/css/death-note-font');
+@import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap');
+
+/* Style all text using the Typewrite class */
+.Typewrite {
+   font-family: 'EB Garamond', serif;
+    color: var(--book-ink);
+}
+
+/* Give major headings the gothic Death Note look */
+h1.Typewrite,
+h3.Typewrite{ 
+    font-family: 'Death Note Font', sans-serif;
+    color: var(--book-ink);    
+    }
+
+    /* Main website background */
+body {
+    background-color: var(--book-paper);
+
+    background-image:
+        linear-gradient(
+            90deg,
+            transparent 39px,
+            #b75c64 39px,
+            #b75c64 40px,
+            transparent 40px
+        ),
+
+        repeating-linear-gradient(
+            transparent 0px,
+            transparent 29px,
+            #b4c2d1 29px,
+            #b4c2d1 30px
+        );
+
+        color: var(--book-ink);
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        font-family: 'EB Garamond', serif; 
+}
+
+/* Main content area */
+main {
+    background-color: transparent;
+    color: var(--book-ink);
+    min-height:auto;
+    padding-left: 60px;
+    padding-right: 20px;
+}
+
+/* Logo "Codenote" Home Button Styling */
+.logo-home {
+display:inline-flex;
+align-items:center;
+justify-content:center;
+text-decoration:none;
+}
+
+/* Logo "Codenote" Home Button Image File */
+.logo-home img{
+width: 55px;
+height: 55px;
+object-fit:contain;
+display:block;
+transition: transform 0.2s ease;
+}
+
+/* Logo "Codenote" Home Button Hover Effect */
+.logo-home:hover img {
+    transform: scale(1.08);
+}
+
+/* Navigation Bar Styling */
+nav{
+    display: none;
+    flex-direction: column;
+    gap:20px;
+}
+
+nav.active {
+    display: flex;
+}
+
+/* hamburger menu button styling */
+#menu-toggle {
+    background: transparent;
+    border: none;
+    color: var(--book-ink);
+    font-size: 28px;
+    cursor: pointer; 
+}
+
+/* Site Header Styling */
+.site-header{
+    display:grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items:center;
+    gap:20px;
+    padding: 20px;
+    margin: 0 20px 0 60px;
+    border: 2px solid #555555;
+    position: relative;
+}
+
+/* Menu Container Styling */
+.menu-container {
+    position: relative;
+    justify-self: end;
+    width: fit-content;
+}
+
+/* Logo "Codenote" Home Button Positioning */
+.logo-home {
+    justify-self: start;
+}
+
+/* Brand Text Positioning */
+.brand-text {
+    text-align: center;
+}
+
+/* Site Header Navigation Positioning */
+.site-header nav {
+    position: absolute;
+    top: 50%;
+    right:calc(100% + 15px);
+    transform: translateY(-50%);
+    background-color: var(--book-paper);
+    border: 1px solid #a39b8d;
+    padding: 15px;
+    z-index: 100;
+    
+}
+
+/* Welcome Section Styling */
+#Welcome{
+    text-align:center;
+    padding:30px 20px;
+    margin:20px 60px;
+    border: 2px solid #555555;
+
+}
+
+/* Kira GIF Container Styling */
+.Kira-gif {
+    display:block;
+    margin:25px auto;
+    padding:8px;
+    border: 2px solid #555555; 
+}
+
+/* Site Header Navigation Link Styling */
+.site-header nav a {
+    transition: color 0.2s ease;
+}
+
+/* Site Header Navigation Link Hover Effect */
+.site-header nav a:hover{
+   color: var(--book-ink);
+   text-decoration:underline;
+   text-decoration-color:#9b1c31;
+}
+
+/* Homepge Introduction and Biography Styleing */
+.introduction,
+.biography,
+.project-entries,
+#github-profile,
+.contact-section {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.35);
+    border-left: 3px solid var(--book-ribbon);
+    border-radius: 4px;
+    line-height: 1.8;
+}
+
+/* Footer Styling */
+footer {
+    text-align:center;
+    padding: 25px 20px;
+    border-top: 1px solid #555555;
+    margin: 40px 20px 0 60px;
+}
+
+/* Footer Link Styling */
+footer a {
+    text-decoration:none;
+    transition: color 0.2s ease;
+}
+
+/* Footer Link Hover Effect */
+footer a:hover {
+   color: var(--book-ink);
+   text-decoration:underline;
+   text-decoration-color:#9b1c31;
+}
+
+/* Footer Paragraph Styling */
+footer p {
+    font-size: 14px;
+}
+
+/* Media Queries for Responsive Design */
+@media (max-width:600px) {
+    .site-header {
+       grid-template-columns: 1fr;
+       padding: 15px 10px;
+    }
+
+    .site-header nav {
+        justify-self: center;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .brand-text {
+        text-align: center;
+    }
+
+    #Welcome {
+        margin: 20px 10px;
+    }
+
+    .Kira-gif {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .logo-home {
+        justify-self: center;
+    }
+
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+    .site-header {
+        padding: 16px 24px;
+    }
+}
+
+/* Codenote Book Design Variables */
+:root {
+    --book-leather: #101010;
+    --book-edges: #454545;
+    --book-highlight: #292929;
+    --book-paper: #eee9db;
+    --book-ink: #292724;
+    --book-ribbon: #751e2c;
+    --book-radius: 8px;
+}
+
+/* Full screen Book Entrrance */
+#book-cover {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background-color: var(--book-leather);
+    overflow: hidden;
+    transition: opacity 0.4s ease;
+}
+
+/* Physical Noteboook Structure */
+.book {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    perspective: 1000px;
+ 
+}
+
+/* Stationary Leather Spine */
+.book-spine {
+    position: absolute;
+    top: 4px;
+    bottom: 10px;
+    left: 4px;
+    width:14px;
+    background: linear-gradient(
+        90deg,
+        #080808,
+        #252525,
+        #101010
+    );
+    border-radius: 8px 0 0 8px;
+    z-index: 5;
+    pointer-events: none;
+}
+
+/* Continuous Leather Book Cover */
+#open-book {
+    position: absolute;
+    inset: 4px 4px 10px 4px;
+    z-index: 4;
+    box-sizing: border-box;
+
+    background: linear-gradient(
+        90deg,
+        #080808 0%,
+        #252525 1%,
+        #151515 2%,
+        #101010 4%,
+        var(--book-leather) 8%
+
+    );
+
+    color: white;
+    border: 1px solid var(--book-edges);
+    border-radius: var(--book-radius);
+
+    box-shadow:
+        inset 0 0 8px #333333,
+        inset 0 0 40px #080808;
+
+    cursor: pointer;
+    transform-origin: left center;
+    backface-visibility: hidden;
+    transition: transform 1s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Front Cover Title */
+.book-title {
+    position: absolute;
+    top: 15%;
+    left: 0%;
+    width: 100%;
+    font-family: 'Death Note Font', sans-serif;
+    font-size: clamp(36px, 8vw, 110px);
+    text-align: center;
+}
+
+/*  Opening Instruction */
+.book-instruction {
+    position: absolute;
+    bottom: 25px;
+    right: 25px;
+    font-family: 'EB Garamond', serif;
+    font-size: 20px;  
+}
+
+/* Opening Arrow */
+.book-arrow {
+    display: block;
+    font-size: 32px;
+    text-align: right;
+}
+
+/* Physical Book Cover */
+.book-back {
+    position: absolute;
+    inset: 4px 4px 5px 4px;
+    background: var(--book-leather);
+    border: 1px solid var(--book-edges);
+    border-radius: var(--book-radius);
+    z-index: 1;
+}
+
+/* Recessed Notebook Paper */
+.book-pages {
+    position: absolute;
+    inset: 8px 8px 12px 12px;
+    background: repeating-linear-gradient(
+      0deg,
+      #b5afa3 0px,
+      #eee9db 1px,
+      #d2ccbf 2px
+    );
+    border-radius: 4px;
+    z-index: 2;
+}
+
+/* Crimson Ribbon Bookmark */
+.book-bookmark {
+    position: absolute;
+    bottom: 0;
+    right: 22%;
+    width: 22px;
+    height: 32px;
+    background: linear-gradient(
+        90deg,
+        #451019,
+        var(--book-ribbon),
+        #451019
+    );
+    clip-path: polygon(
+        0 0, 100% 0, 100% 100%,
+        50% 80%, 0 100%
+    );
+    z-index: 3;
+}
+
+/* Reveal Actual Notebook Interior */
+#book-cover.opening {
+    background-color: transparent;
+}
+
+#book-cover.opening .book-back,
+#book-cover.opening .book-pages,
+#book-cover.opening .book-bookmark,
+#book-cover.opening .book-spine{
+    visibility: hidden;
+}
+
+#book-cover.opening #open-book {
+    inset: 0;
+    transform-origin: left center;
+}
+
+/* Book Opening Animation */
+#book-cover.opening #open-book {
+    transform: rotateY(-160deg);
+}
+
+/*Reveal Homepage */
+#book-cover.reveal {
+    opacity: 0;
+    pointer-events: none;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+    #open-book,
+    #book-cover {
+        transition: none;
+    
+    }
+}
+
+/* Interactive Codenote Notebook Styling */
+#notebook {
+    text-align: center;
+    margin: 30px auto;
+    max-width: 800px;
+    padding: 25px;
+    background-color: rgba(255, 255, 255, 0.35);
+    border: 1px solid #a39b8d;
+    border-radius: 4px;
+}
+
+/* Notebook Input Styling */
+#note-input {
+    background-color: var(--book-paper);
+    color: var(--book-ink);
+    border: 2px solid gray;
+    padding: 10px;
+    font-family: 'EB Garamond', serif;
+    font-size: 16px;
+    max-width: 90%;
+}
+
+/* Notebook Button Styling */
+#notebook button {
+    background-color: var(--book-paper);
+    color: var(--book-ink);
+    border: 1px solid #777777;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-family: 'EB Garamond', serif;
+}
+
+/* Notebook Button Hover Effect */
+#notebook button:hover {
+    border-color: #9b1c31;
+}
+
+/* Notebook List Styling */
+#note-list {
+    list-style: none;
+    padding: 0;
+}
+
+#note-list li {
+    padding: 10px;
+    border-bottom: 1px solid #555555;
+    overflow-wrap: anywhere;
+}
+
+#note-list li button {
+    margin-left: 15px;
+}
+
+/* Contact Form Styling */
+#contact-form input,
+#contact-form textarea {
+    background-color : var(--book-paper);
+    color: var(--book-ink);
+    border: 1px solid #777777;
+    padding: 10px;
+    font-family: 'EB Garamond', serif;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Contact Form Button Styling */
+#contact-form button {
+    background-color: var(--book-paper);
+    color: var(--book-ink);
+    border: 1px solid #777777;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-family: 'EB Garamond', serif;
+}
+
+/* Contact Form Button Hover Effect */
+#contact-form button:hover {
+    border-color: var(--book-ribbon);
+}
+
+/* Codenote Page Navigation */
+.page-navigation {
+    display:grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 10px;
+    margin: 30px 20px 0 60px;
+    padding: 15px 0;
+}
+
+/* Previous Page */
+.page-prev {
+justify-self: start;
+}
+
+/* Next Page */
+.page-next {
+    justify-self: end;
+}
+
+/* Notebook Page Number */
+.page-number {
+    color: var(--book-ink);
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Page Navigation Links */
+.page-navigation a {
+    color: var(--book-ink);
+    font-size: 18px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+/* Page Navigation Hover Effect */
+.page-navigation a:hover {
+    color: var(--book-ribbon);
+    text-decoration: underline;
+}
+
+/* Codenote Page Turn */
+.page-turn {
+    position: fixed;
+    inset: 0;
+    z-index: 999;
+    perspective: 1500px;
+    pointer-events: none;
+}
+
+/* Turning Notebook Paper */
+.turning-paper {
+    position: absolute;
+    inset: 0;
+    background-color: var(--book-paper);
+    background-image: repeating-linear-gradient(
+        transparent 0px,
+        transparent 29px,
+        #b4c2d1 29px,
+        #b4c2d1 30px
+    );
+    transform-origin: left center;
+    backface-visibility: hidden;
+    box-shadow: 5px 0 20px rgba(0, 0, 0, 0.25);
+}
+
+/* Forward Page Turn */
+@keyframes turn-forward {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(-90deg);
+    }
+}
+
+/* Backward Page Turn */
+@keyframes turn-backward {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(90deg);
+    }
+}
+
+/* Forward Page Animation */
+.turning-paper.forward {
+    animation: turn-forward 0.6s ease-in-out forwards;
+}
+
+/* backward Page Animation */
+.turning-paper.backward {
+    animation: turn-backward 0.6s ease-in-out forwards;
+}
+
+/* Page Turn Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .turning-paper {
+        animation: none;
+    }
+}
+
+/* Destination Page Preview */
+.page-preview {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    z-index: 998;
+    background-color: var(--book-paper);
+}
+
+.turning-paper {
+    overflow: hidden;
+}
+
+
