@@ -32,7 +32,7 @@ if (form) {
         const field = event.target;
         const errorElement = document.querySelector(`#${field.id}-error`);
 
-        if (errorElement && field.value.trim() !== "" && field.validity.valid) {
+    if (errorElement) {
             errorElement.textContent = "";
         }
     });
