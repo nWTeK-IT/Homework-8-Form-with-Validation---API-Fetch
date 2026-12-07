@@ -1,12 +1,12 @@
 # The Codenote
-## Homework 7 — Interactive DOM Project
+## Homework 8 — Form with Validation & API Fetch
 
-**Status:** Homework 7 interactive features implemented and manually tested, including bonus list removal.
+**Status:** Homework 8 required form validation and bonus API implemented; functionality manually tested by the developer.
 
 **Developer:** Jason Marsden  
 **Project:** The Codenote — Personal Portfolio Website  
 **Course:** Web Development  
-**Last updated:** November 29, 2026  
+**Last updated:** December 6, 2026  
 **Technologies:** HTML5, CSS3, JavaScript, DOM, Fetch API, Git, GitHub, GitHub Pages
 
 ---
@@ -21,7 +21,7 @@ The website features a Death Note-inspired design,
 combining custom typography, dark colors, animations,
 and responsive layouts.
 
-Milestone 2 established the visual styling and responsive layouts across desktop, tablet, and mobile devices. Homework 4 introduced accessibility improvements. Milestone 3 builds on both with intentional visual design, WCAG AA contrast verification, and an accessible contact form. Milestone 4 adds interactive navigation, JavaScript form validation, and live GitHub profile data. Homework 7 adds an interactive book entrance and dynamic notebook.
+Milestone 2 established the visual styling and responsive layouts across desktop, tablet, and mobile devices. Homework 4 introduced accessibility improvements. Milestone 3 builds on both with intentional visual design, WCAG AA contrast verification, and an accessible contact form. Milestone 4 adds interactive navigation, JavaScript form validation, and live GitHub profile data. Homework 7 adds an interactive book entrance and dynamic notebook. Homework 8 expands the contact form and refines JavaScript validation while retaining live GitHub profile data.
 
 ---
 
@@ -69,7 +69,46 @@ development projects and technical accomplishments. It also displays live public
 
 ### Contact Me — contact.html
 
-The Contact Me page includes a labeled contact form with required name, email, and message fields and JavaScript-powered error messages.
+The Contact Me page includes a labeled contact form with required name, email, subject, and message fields and JavaScript-powered error messages.
+
+---
+
+## Homework 8 Development Log — December 6, 2026
+
+### 1. Accessible HTML Form
+The contact form contains four required fields: Name, Email, Subject, and Message. Each label's `for` attribute matches its field's unique ID. The form uses text and email inputs, a textarea, a fieldset and legend, and individual error elements with `aria-live="polite"`.
+
+### 2. Empty Field Validation
+The external `style.js` file intercepts the submit event using `event.preventDefault()`. It selects required fields, checks trimmed values for emptiness, and displays errors using `textContent` rather than alerts. The form uses `novalidate` to allow custom feedback.
+
+### 3. Format Validation and Automatic Error Clearing
+The email input uses `type="email"` and the browser validity API to detect invalid email formats. An input event listener clears the corresponding error as soon as the user begins editing the field. Validation runs again on the next submission.
+
+### 4. Bonus — Public GitHub API
+The Projects page uses `fetch()` to request public profile data from `https://api.github.com/users/nWTeK-IT`. It displays the username and public repository count in the DOM. The code checks `response.ok`, parses JSON, and uses `.catch()` to display a fallback message when the request fails.
+
+### Testing and Verification
+
+| Test | Result |
+| --- | --- |
+| Four fields with matching labels and IDs | Verified in repository source |
+| Empty required fields display DOM errors | Passed in developer testing |
+| Invalid email displays an error | Passed in developer testing |
+| Editing a field clears its error | Passed in developer testing |
+| GitHub profile data displays | Passed in developer testing |
+| API failure handling | Implemented; failure simulation not confirmed |
+
+### Homework 8 Checklist
+
+- [x] Accessible form with at least four labeled fields and appropriate input types.
+- [x] Prevent default submission and display empty-field errors in the DOM.
+- [x] Validate email format and clear errors automatically on input.
+- [x] Bonus: fetch public API data and handle request errors.
+
+### Scope and Future Improvements
+The form is a client-side validation demonstration; it does not send messages or automatically reset after successful validation. These enhancements are outside the Homework 8 requirements. WAVE review identified remaining alerts associated with notebook headings and page navigation; these will be reviewed during capstone development. No claim of a clean site-wide accessibility audit is made for this version.
+
+**Homework 8 repository:** [The Codenote — Homework 8](https://github.com/nWTeK-IT/Homework-8-Form-with-Validation---API-Fetch)
 
 ---
 
@@ -503,4 +542,4 @@ for future development of The Codenote.
 ---
 
 **Developed by Jason Marsden**  
-**Last updated November 29, 2026**
+**Last updated December 6, 2026**
